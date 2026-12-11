@@ -1,7 +1,3 @@
-// Student Management System
-// Features: Add, View, Search, Update, Delete students.
-// Data is saved to "students.txt" so it is still there next time you run the program.
-
 #include <iostream>
 #include <fstream>
 #include <vector>
@@ -34,12 +30,12 @@ template <typename T>
 T readNumber(const string& prompt) {
     T value;
     while (true) {
-        cout << prompt;
-        if (cin >> value) {
-            clearInput();
+      cout << prompt;
+           if (cin >> value) {
+              clearInput();
             return value;
         }
-        if (cin.eof()) exit(0);
+           if (cin.eof()) exit(0);
         cout << "Invalid input, please enter a number.\n";
         clearInput();
     }
